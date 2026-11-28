@@ -6,7 +6,7 @@
   "sprint_start": "2026-10-19",
   "sprint_end": "2026-11-01",
   "initial_scope": 6,
-  "updated_at": "2026-11-28T04:21:10.547Z",
+  "updated_at": "2026-11-28T13:19:37.844Z",
   "history": [
     {
       "date": "2026-10-19",
@@ -244,6 +244,12 @@
     },
     {
       "date": "2026-11-27",
+      "total": 6,
+      "done": 3,
+      "remaining": 3
+    },
+    {
+      "date": "2026-11-28",
       "total": 6,
       "done": 6,
       "remaining": 0
